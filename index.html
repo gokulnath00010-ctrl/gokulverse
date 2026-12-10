@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Gokulverse is a creative universe for videos, music, digital art, cinema and AI learning.">
+<meta name="theme-color" content="#090b18">
+<title>Gokulverse — Create Your Own Universe</title>
+<style>
+:root{--bg:#080a16;--panel:#101429;--panel2:#151b35;--text:#f5f6ff;--muted:#a4abc7;--purple:#9a75ff;--cyan:#61e3f4;--line:rgba(181,190,255,.14);--glow:0 18px 70px rgba(89,64,190,.18);--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:radial-gradient(ellipse at 80% -10%,rgba(111,72,221,.23),transparent 36%),radial-gradient(ellipse at 0% 45%,rgba(35,137,173,.10),transparent 35%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}button{cursor:pointer}.container{width:min(1160px,calc(100% - 40px));margin:auto}.topbar{position:sticky;top:0;z-index:20;background:rgba(8,10,22,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:900;letter-spacing:.12em;font-size:1.03rem}.brand span{color:var(--cyan)}.navlinks{display:flex;align-items:center;gap:22px;color:#c7cbe0;font-size:.88rem}.navlinks a:hover,.navlinks a.active{color:var(--cyan)}.nav-actions{display:flex;align-items:center;gap:10px}.lang,.menu-btn{border:1px solid var(--line);color:var(--text);background:#151a30;border-radius:12px;padding:9px 12px}.menu-btn{display:none}.hero{min-height:650px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:40px;padding:76px 0 86px}.eyebrow{display:inline-flex;gap:9px;align-items:center;border:1px solid rgba(154,117,255,.32);background:rgba(154,117,255,.09);color:#c8b7ff;padding:7px 12px;border-radius:999px;font-size:.76rem;letter-spacing:.12em;text-transform:uppercase}.dot{width:7px;height:7px;background:var(--cyan);border-radius:50%;box-shadow:0 0 15px var(--cyan)}h1{font-size:clamp(3.2rem,7vw,6.3rem);line-height:.99;letter-spacing:-.065em;margin:24px 0}.gradient{background:linear-gradient(100deg,#fff 5%,#bda9ff 52%,#69e8f3);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{font-size:1.08rem;color:var(--muted);max-width:560px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid transparent;border-radius:14px;padding:13px 19px;font-weight:750;transition:.2s}.btn:hover{transform:translateY(-2px)}.primary{background:linear-gradient(110deg,#8e68f5,#5bcae8);color:#080a16;box-shadow:0 9px 28px rgba(119,103,239,.25)}.secondary{border-color:var(--line);background:rgba(255,255,255,.035);color:var(--text)}.hero-art{position:relative;min-height:460px;display:grid;place-items:center}.orb{position:absolute;width:min(410px,85vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,rgba(119,224,255,.35),rgba(124,79,228,.22) 38%,rgba(12,15,37,.15) 68%);border:1px solid rgba(185,177,255,.22);box-shadow:0 0 100px rgba(115,83,230,.23),inset 0 0 70px rgba(84,190,220,.09)}.orbit{position:absolute;width:480px;height:170px;border:1px solid rgba(122,218,245,.32);border-radius:50%;transform:rotate(-28deg)}.orbit.two{transform:rotate(52deg);width:430px;height:220px;border-color:rgba(171,132,255,.34)}.planet{position:absolute;width:18px;height:18px;border-radius:50%;background:var(--cyan);box-shadow:0 0 24px var(--cyan);top:23%;right:17%}.planet.p2{width:11px;height:11px;background:#b08bff;box-shadow:0 0 20px #b08bff;left:13%;bottom:25%;top:auto}.hero-logo{position:relative;text-align:center}.hero-logo .symbol{font-size:6rem;filter:drop-shadow(0 0 35px rgba(139,117,255,.7))}.hero-logo strong{display:block;font-size:1.55rem;letter-spacing:.24em}.hero-logo small{color:var(--cyan);letter-spacing:.25em}.float-card{position:absolute;padding:13px 16px;border:1px solid var(--line);border-radius:16px;background:rgba(16,20,41,.86);backdrop-filter:blur(15px);box-shadow:var(--glow);font-size:.82rem}.float-card b{display:block}.fc1{top:12%;left:0}.fc2{bottom:13%;right:0}.section{padding:82px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:30px}.kicker{color:var(--cyan);font-size:.75rem;text-transform:uppercase;letter-spacing:.18em;font-weight:800}.section h2{font-size:clamp(2rem,4vw,3.2rem);letter-spacing:-.045em;line-height:1.1;margin:8px 0}.section-head p{max-width:470px;color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(145deg,rgba(25,31,61,.92),rgba(13,17,35,.94));padding:24px;min-height:220px;transition:.25s}.card:hover{transform:translateY(-5px);border-color:rgba(110,220,240,.42);box-shadow:var(--glow)}.card-icon{width:48px;height:48px;display:grid;place-items:center;border-radius:15px;background:rgba(154,117,255,.15);color:#c8b7ff;font-size:1.4rem;margin-bottom:24px}.card h3{margin:0 0 7px;font-size:1.25rem}.card p{margin:0;color:var(--muted);font-size:.92rem}.arrow{position:absolute;right:22px;top:22px;color:var(--cyan);font-size:1.2rem}.wide-card{grid-column:span 2;background:radial-gradient(circle at 90% 10%,rgba(115,88,220,.28),transparent 38%),linear-gradient(140deg,#171d3b,#101429)}.tag{display:inline-block;margin-top:17px;color:#c9c0ff;background:rgba(154,117,255,.12);padding:5px 10px;border-radius:999px;font-size:.72rem}.showcase{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.show-tile{min-height:190px;border-radius:20px;border:1px solid var(--line);padding:20px;display:flex;flex-direction:column;justify-content:end;position:relative;overflow:hidden;background:linear-gradient(145deg,rgba(91,67,171,.48),rgba(13,20,39,.96))}.show-tile:nth-child(2){background:linear-gradient(145deg,rgba(28,125,147,.42),rgba(13,20,39,.96))}.show-tile:nth-child(3){background:linear-gradient(145deg,rgba(145,75,131,.4),rgba(13,20,39,.96))}.show-tile:before{content:"";position:absolute;width:180px;height:180px;border:1px solid rgba(255,255,255,.13);border-radius:50%;right:-40px;top:-60px;box-shadow:0 0 0 22px rgba(255,255,255,.025),0 0 0 48px rgba(255,255,255,.02)}.show-tile>*{position:relative}.show-tile small{color:var(--cyan);letter-spacing:.15em;text-transform:uppercase}.show-tile h3{font-size:1.35rem;margin:5px 0}.studio{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}.studio-panel{border:1px solid var(--line);border-radius:var(--radius);padding:26px;background:linear-gradient(145deg,#171d3a,#0e1227)}.feature-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.feature{border:1px solid var(--line);background:rgba(255,255,255,.025);border-radius:14px;padding:13px;font-size:.88rem}.feature span{display:block;color:var(--cyan);font-size:1.1rem;margin-bottom:5px}.project-form{display:grid;gap:12px;margin-top:18px}.field{width:100%;border:1px solid var(--line);border-radius:12px;background:#0a0e20;color:var(--text);padding:12px 14px;outline:none}.field:focus{border-color:var(--purple)}textarea.field{min-height:90px;resize:vertical}.project-list{margin-top:16px;display:grid;gap:9px}.project-item{padding:11px 13px;border:1px solid var(--line);border-radius:12px;color:#dce1fa;font-size:.88rem;display:flex;justify-content:space-between;gap:10px}.project-item button{background:none;border:0;color:#ff9eae}.notice{color:var(--muted);font-size:.78rem;margin-top:10px}.course-band{border:1px solid rgba(154,117,255,.25);border-radius:26px;padding:34px;background:radial-gradient(circle at 90% 0%,rgba(93,211,231,.15),transparent 35%),linear-gradient(120deg,#171b38,#101429);display:flex;align-items:center;justify-content:space-between;gap:24px}.course-band p{color:var(--muted);max-width:620px}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.socials{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.social{border:1px solid var(--line);border-radius:12px;padding:10px 13px;color:#d8dcf1;background:rgba(255,255,255,.025);font-size:.86rem}.social:hover{border-color:var(--cyan);color:var(--cyan)}.contact-box{border:1px solid var(--line);border-radius:var(--radius);padding:24px;background:rgba(16,20,41,.8)}.footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.82rem}.footer-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.empty{color:var(--muted);font-size:.86rem}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#e9e5ff;color:#17112c;padding:11px 17px;border-radius:12px;z-index:50;transition:.25s;font-weight:700}.toast.show{opacity:1;transform:translate(-50%,0)}[data-ta]{display:none}.tamil [data-en]{display:none}.tamil [data-ta]{display:initial}.tamil .block-ta{display:block}.tamil .block-en{display:none}
+@media(max-width:900px){.navlinks{gap:12px;font-size:.78rem}.hero{grid-template-columns:1fr;min-height:auto;padding-top:65px}.hero-art{min-height:390px}.grid{grid-template-columns:repeat(2,1fr)}.wide-card{grid-column:span 2}}
+@media(max-width:680px){.container{width:min(100% - 30px,1160px)}.nav{height:68px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;padding:18px 22px 22px;background:#0b0e20;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch}.navlinks.open{display:flex}.navlinks a{padding:8px 0}.hero{padding:54px 0 40px;gap:5px}.hero-art{min-height:330px}.orb{width:290px}.orbit{width:330px;height:125px}.orbit.two{width:300px;height:160px}.hero-logo .symbol{font-size:4.5rem}.float-card{font-size:.72rem;padding:10px 12px}.fc1{left:0}.fc2{right:0}.section{padding:60px 0}.section-head{display:block}.section-head p{margin-top:12px}.grid,.showcase,.studio,.contact-grid{grid-template-columns:1fr}.wide-card{grid-column:auto}.card{min-height:190px}.course-band{display:block;padding:25px}.course-band .btn{margin-top:12px}.feature-list{grid-template-columns:1fr 1fr}.footer-inner{display:block}.footer-inner span{display:block;margin-top:8px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="container nav">
+    <a class="brand" href="#home">GOKUL<span>VERSE</span></a>
+    <nav class="navlinks" id="navlinks" aria-label="Main navigation">
+      <a href="#videos" data-en>Videos</a><a href="#videos" data-ta>வீடியோக்கள்</a>
+      <a href="#music" data-en>Music</a><a href="#music" data-ta>இசை</a>
+      <a href="#art" data-en>Art</a><a href="#art" data-ta>கலை</a>
+      <a href="#cinema" data-en>Cinema</a><a href="#cinema" data-ta>சினிமா</a>
+      <a href="#academy" data-en>AI Academy</a><a href="#academy" data-ta>AI அகாடமி</a>
+      <a href="#contact" data-en>Contact</a><a href="#contact" data-ta>தொடர்பு</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="lang" id="langBtn" type="button" aria-label="Switch language">தமிழ்</button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu">☰</button>
+    </div>
+  </div>
+</header>
+<main>
+<section class="container hero" id="home">
+  <div>
+    <span class="eyebrow"><i class="dot"></i><span data-en>A universe built from imagination</span><span data-ta>கற்பனையால் உருவான ஓர் உலகம்</span></span>
+    <h1><span data-en>CREATE YOUR<br><span class="gradient">OWN UNIVERSE.</span></span><span data-ta>உன் உலகத்தை<br><span class="gradient">நீயே உருவாக்கு.</span></span></h1>
+    <p data-en>Welcome to Gokulverse — a creative home for videos, original music, digital art, cinematic storytelling and AI-powered learning.</p>
+    <p data-ta>வீடியோக்கள், சொந்த இசை, டிஜிட்டல் கலை, சினிமா கதைகள் மற்றும் AI கற்றலுக்கான படைப்பாற்றல் உலகம் — Gokulverse-க்கு வரவேற்கிறோம்.</p>
+    <div class="actions">
+      <a class="btn primary" href="#videos"><span data-en>Explore the universe</span><span data-ta>உலகத்தைப் பாருங்கள்</span> ↗</a>
+      <a class="btn secondary" href="#cinema"><span data-en>Enter Cinema Studio</span><span data-ta>சினிமா ஸ்டுடியோ</span> ▶</a>
+    </div>
+  </div>
+  <div class="hero-art" aria-label="Abstract glowing creative universe illustration">
+    <div class="orb"></div><div class="orbit"></div><div class="orbit two"></div><div class="planet"></div><div class="planet p2"></div>
+    <div class="hero-logo"><div class="symbol">✦</div><strong>GOKULVERSE</strong><small>CREATE · INSPIRE · EXPLORE</small></div>
+    <div class="float-card fc1">✧ <b>Ideas become worlds</b><span>Creativity starts here</span></div>
+    <div class="float-card fc2">◉ <b>One creative universe</b><span>Many ways to express</span></div>
+  </div>
+</section>
+
+<section class="section container" id="videos">
+  <div class="section-head"><div><div class="kicker">01 / Watch & discover</div><h2 data-en>Videos & Shorts</h2><h2 data-ta>வீடியோக்கள் & Shorts</h2></div><p data-en>Your latest videos, short-form stories and featured creative work — gathered in one place.</p><p data-ta>உங்கள் வீடியோக்கள், Shorts மற்றும் படைப்புகளை ஒரே இடத்தில் காணலாம்.</p></div>
+  <div class="grid">
+    <a class="card wide-card" href="#contact"><span class="arrow">↗</span><div class="card-icon">▶</div><h3 data-en>Featured Videos</h3><h3 data-ta>சிறப்பு வீடியோக்கள்</h3><p data-en>A home for your YouTube videos and cinematic uploads. Add your channel link when ready.</p><p data-ta>உங்கள் YouTube வீடியோக்கள் மற்றும் சினிமா படைப்புகளுக்கான இடம். சேனல் இணைப்பை பின்னர் சேர்க்கலாம்.</p><span class="tag">YOUTUBE · VIDEO</span></a>
+    <a class="card" href="#contact"><span class="arrow">↗</span><div class="card-icon">▣</div><h3>Shorts</h3><p data-en>Quick stories, edits, anime moments and creative experiments.</p><p data-ta>சிறுகதைகள், எடிட்ஸ், அனிமே தருணங்கள் மற்றும் புதிய முயற்சிகள்.</p><span class="tag">SHORT-FORM</span></a>
+    <a class="card" href="#contact"><span class="arrow">↗</span><div class="card-icon">✦</div><h3 data-en>Behind the Scenes</h3><h3 data-ta>உருவாக்கத்தின் பின்னால்</h3><p data-en>Show how your ideas move from a first sketch to a finished creation.</p><p data-ta>முதல் ஸ்கெட்ச் முதல் இறுதிப் படைப்பு வரை உங்கள் செயல்முறையைப் பகிருங்கள்.</p><span class="tag">CREATOR JOURNEY</span></a>
+    <a class="card" href="#contact"><span class="arrow">↗</span><div class="card-icon">◉</div><h3 data-en>Live Sessions</h3><h3 data-ta>நேரலை நிகழ்வுகள்</h3><p data-en>Announce live chats, premieres, Q&A sessions and community events.</p><p data-ta>நேரலை உரையாடல்கள், premiere, கேள்வி-பதில் மற்றும் சமூக நிகழ்வுகளை அறிவிக்கவும்.</p><span class="tag">LIVE COMMUNITY</span></a>
+  </div>
+</section>
+
+<section class="section container" id="music">
+  <div class="section-head"><div><div class="kicker">02 / Sound & emotion</div><h2 data-en>Music Studio</h2><h2 data-ta>இசை ஸ்டுடியோ</h2></div><p data-en>A dedicated space for original tracks, releases, albums and the stories behind your sound.</p><p data-ta>உங்கள் சொந்த பாடல்கள், வெளியீடுகள், ஆல்பங்கள் மற்றும் இசைப் பயணத்திற்கான இடம்.</p></div>
+  <div class="showcase">
+    <div class="show-tile"><small>01 / Releases</small><h3 data-en>Original Songs</h3><h3 data-ta>சொந்த பாடல்கள்</h3><span data-en>Share your music journey.</span><span data-ta>உங்கள் இசைப் பயணத்தைப் பகிருங்கள்.</span></div>
+    <div class="show-tile"><small>02 / Listen</small><h3>Spotify & Streaming</h3><span data-en>Connect listeners to official releases.</span><span data-ta>அதிகாரப்பூர்வ இசை வெளியீடுகளுடன் இணைக்கவும்.</span></div>
+    <div class="show-tile"><small>03 / Studio notes</small><h3 data-en>Making the Music</h3><h3 data-ta>இசை உருவாக்கம்</h3><span data-en>Ideas, lyrics and production stories.</span><span data-ta>யோசனைகள், பாடல் வரிகள் மற்றும் தயாரிப்பு அனுபவங்கள்.</span></div>
+  </div>
+  <p class="notice" data-en>Spotify listening and music distribution are connected through your official artist or track links; no tracks are published automatically from this page.</p><p class="notice" data-ta>Spotify பாடல்களைக் கேட்கவும் வெளியீடுகளைப் பார்க்கவும் உங்கள் அதிகாரப்பூர்வ இணைப்புகள் தேவை.</p>
+</section>
+
+<section class="section container" id="art">
+  <div class="section-head"><div><div class="kicker">03 / Made by imagination</div><h2 data-en>Art Gallery</h2><h2 data-ta>கலைக்கூடம்</h2></div><p data-en>Showcase illustrations, anime-inspired artwork, character concepts and digital experiments.</p><p data-ta>ஓவியங்கள், அனிமே கலை, கதாபாத்திர வடிவமைப்புகள் மற்றும் டிஜிட்டல் முயற்சிகளைக் காட்சிப்படுத்துங்கள்.</p></div>
+  <div class="grid">
+    <div class="card"><div class="card-icon">✎</div><h3 data-en>Character Designs</h3><h3 data-ta>கதாபாத்திர வடிவமைப்பு</h3><p data-en>Original heroes, expressions, outfits and visual concepts.</p><p data-ta>சொந்த ஹீரோக்கள், முகபாவனைகள், உடைகள் மற்றும் வடிவமைப்புகள்.</p></div>
+    <div class="card"><div class="card-icon">▧</div><h3 data-en>Digital Artwork</h3><h3 data-ta>டிஜிட்டல் கலை</h3><p data-en>Finished pieces, experiments and creative collections.</p><p data-ta>முழுமையான படைப்புகள் மற்றும் கலைத் தொகுப்புகள்.</p></div>
+    <div class="card"><div class="card-icon">◈</div><h3 data-en>Concept Worlds</h3><h3 data-ta>கற்பனை உலகங்கள்</h3><p data-en>Locations, creatures, props and environments for stories.</p><p data-ta>கதைகளுக்கான இடங்கள், உயிரினங்கள் மற்றும் சூழல்கள்.</p></div>
+  </div>
+</section>
+
+<section class="section container" id="cinema">
+  <div class="section-head"><div><div class="kicker">04 / Imagine · Plan · Create</div><h2 data-en>Cinema Studio</h2><h2 data-ta>சினிமா ஸ்டுடியோ</h2></div><p data-en>From the first idea to the final cut: plan your films, build scenes and present your cinematic projects.</p><p data-ta>முதல் யோசனையிலிருந்து இறுதிப் படம் வரை: கதைகளைத் திட்டமிட்டு, காட்சிகளை உருவாக்கி, உங்கள் திரைப்படங்களைப் பகிருங்கள்.</p></div>
+  <div class="studio">
+    <div class="studio-panel">
+      <div class="kicker">Your creative workspace</div><h3 data-en>Every film begins with an idea.</h3><h3 data-ta>ஒவ்வொரு திரைப்படமும் ஒரு யோசனையில் தொடங்குகிறது.</h3>
+      <p class="empty" data-en>Use this project planner to keep your film ideas organized. Your saved project list stays in this browser on this device.</p><p class="empty" data-ta>உங்கள் திரைப்பட யோசனைகளை ஒழுங்குபடுத்த இந்த திட்டமிடியைப் பயன்படுத்துங்கள். இந்த சாதனத்தின் browser-ல் திட்டங்கள் சேமிக்கப்படும்.</p>
+      <div class="feature-list">
+        <div class="feature"><span>▤</span><b data-en>Script Writer</b><b data-ta>திரைக்கதை</b></div>
+        <div class="feature"><span>▦</span><b data-en>Storyboard</b><b data-ta>ஸ்டோரிபோர்டு</b></div>
+        <div class="feature"><span>◉</span><b data-en>Scene Builder</b><b data-ta>காட்சி உருவாக்கம்</b></div>
+        <div class="feature"><span>✧</span><b data-en>Character Creator</b><b data-ta>கதாபாத்திரம்</b></div>
+        <div class="feature"><span>▶</span><b data-en>AI Video Tools</b><b data-ta>AI வீடியோ கருவிகள்</b></div>
+        <div class="feature"><span>▣</span><b data-en>Film Gallery</b><b data-ta>திரைப்படக் காட்சியகம்</b></div>
+      </div>
+    </div>
+    <div class="studio-panel">
+      <div class="kicker">Project planner</div><h3 data-en>Create a film project</h3><h3 data-ta>புதிய திரைப்படத் திட்டம்</h3>
+      <form class="project-form" id="projectForm">
+        <input class="field" id="projectName" required maxlength="60" placeholder="Film / project title" aria-label="Film project title">
+        <select class="field" id="projectType" aria-label="Project type"><option>Short Film</option><option>Anime / Animation</option><option>Feature Film</option><option>Music Video</option><option>Other</option></select>
+        <textarea class="field" id="projectIdea" maxlength="240" placeholder="One-line story idea (optional)" aria-label="Project idea"></textarea>
+        <button class="btn primary" type="submit"><span data-en>＋ Add project</span><span data-ta>＋ திட்டத்தைச் சேர்</span></button>
+      </form>
+      <div class="project-list" id="projectList" aria-live="polite"></div>
+      <p class="notice" data-en>Note: This planner organizes ideas; it does not render or edit video. AI generation and full editing need separate tools or integrations.</p>
+      <p class="notice" data-ta>குறிப்பு: இது திட்டங்களை ஒழுங்குபடுத்தும் கருவி மட்டுமே. உண்மையான வீடியோ எடிட்டிங் அல்லது AI உருவாக்கத்திற்கு தனி கருவிகள் தேவை.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section container" id="academy">
+  <div class="course-band">
+    <div><div class="kicker">05 / Learn & level up</div><h2 data-en>AI Academy</h2><h2 data-ta>AI அகாடமி</h2><p data-en>Creative learning for the next generation — AI tools, digital storytelling, art workflows and creator skills. Add your courses and products here as they become available.</p><p data-ta>AI கருவிகள், டிஜிட்டல் கதைசொல்லல், கலை உருவாக்கம் மற்றும் creator திறன்களைக் கற்றுக்கொள்ளும் இடம். உங்கள் பாடநெறிகள் மற்றும் தயாரிப்புகளை இங்கே சேர்க்கலாம்.</p></div>
+    <a href="#contact" class="btn primary"><span data-en>Explore learning</span><span data-ta>கற்றலைத் தொடங்கு</span> ↗</a>
+  </div>
+</section>
+
+<section class="section container" id="contact">
+  <div class="section-head"><div><div class="kicker">06 / Let's connect</div><h2 data-en>Contact & Community</h2><h2 data-ta>தொடர்பு & சமூகம்</h2></div><p data-en>Follow the journey, discover new releases or get in touch about creative collaborations.</p><p data-ta>புதிய படைப்புகளைப் பாருங்கள் அல்லது இணைந்து பணியாற்ற தொடர்பு கொள்ளுங்கள்.</p></div>
+  <div class="contact-grid">
+    <div class="contact-box"><h3 data-en>Find Gokulverse online</h3><h3 data-ta>Gokulverse-ஐ இணையத்தில் தொடருங்கள்</h3><p class="empty" data-en>Replace these placeholder links with your official profiles when ready.</p><p class="empty" data-ta>உங்கள் அதிகாரப்பூர்வ சமூக வலைத்தள இணைப்புகளை பின்னர் சேர்க்கவும்.</p>
+      <div class="socials"><a class="social" href="#contact">YouTube ↗</a><a class="social" href="#contact">Instagram ↗</a><a class="social" href="#contact">Spotify ↗</a><a class="social" href="#contact">More platforms ↗</a></div>
+    </div>
+    <div class="contact-box"><h3 data-en>Send an enquiry</h3><h3 data-ta>விசாரணை அனுப்புங்கள்</h3><p class="empty" data-en>This sample form opens your email app. Add a real contact email before publishing.</p><p class="empty" data-ta>இந்த மாதிரி form உங்கள் email செயலியைத் திறக்கும். வெளியிடுவதற்கு முன் உண்மையான email முகவரியைச் சேர்க்கவும்.</p>
+      <form class="project-form" id="contactForm"><input class="field" id="senderName" required placeholder="Your name" aria-label="Your name"><input class="field" id="senderEmail" type="email" required placeholder="Your email" aria-label="Your email"><textarea class="field" id="senderMessage" required placeholder="Your message" aria-label="Your message"></textarea><button class="btn secondary" type="submit"><span data-en>Prepare email ↗</span><span data-ta>மின்னஞ்சலைத் தயார் செய் ↗</span></button></form>
+      <p class="notice">Email delivery is not connected yet. Configure your real email address or an email service before launch.</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer"><div class="container footer-inner"><a class="brand" href="#home">GOKUL<span>VERSE</span></a><span>© <span id="year"></span> Gokulverse. Made for imagination.</span><span>CREATE · INSPIRE · EXPLORE</span></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const $=s=>document.querySelector(s);
+const nav=$('#navlinks');
+$('#menuBtn').addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+let tamil=false;
+$('#langBtn').addEventListener('click',()=>{tamil=!tamil;document.body.classList.toggle('tamil',tamil);document.documentElement.lang=tamil?'ta':'en';$('#langBtn').textContent=tamil?'English':'தமிழ்';});
+$('#year').textContent=new Date().getFullYear();
+function toast(message){const el=$('#toast');el.textContent=message;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),2600)}
+const storageKey='gokulverse-projects-v1';
+function loadProjects(){try{return JSON.parse(localStorage.getItem(storageKey)||'[]')}catch{return []}}
+function renderProjects(){const list=$('#projectList');const projects=loadProjects();list.innerHTML='';if(!projects.length){list.innerHTML='<p class="empty">No projects yet — add your first film idea above.</p>';return}projects.forEach((p,i)=>{const row=document.createElement('div');row.className='project-item';const info=document.createElement('span');info.textContent=p.name+' · '+p.type;const del=document.createElement('button');del.type='button';del.textContent='Remove';del.setAttribute('aria-label','Remove '+p.name);del.addEventListener('click',()=>{const next=loadProjects();next.splice(i,1);localStorage.setItem(storageKey,JSON.stringify(next));renderProjects()});row.append(info,del);list.append(row)})}
+$('#projectForm').addEventListener('submit',e=>{e.preventDefault();const name=$('#projectName').value.trim();if(!name)return;const projects=loadProjects();projects.push({name,type:$('#projectType').value,idea:$('#projectIdea').value.trim()});localStorage.setItem(storageKey,JSON.stringify(projects));e.target.reset();renderProjects();toast('Project added to this browser.')});
+renderProjects();
+$('#contactForm').addEventListener('submit',e=>{e.preventDefault();const subject=encodeURIComponent('Gokulverse enquiry from '+$('#senderName').value.trim());const body=encodeURIComponent('From: '+$('#senderName').value.trim()+' ('+$('#senderEmail').value.trim()+')\n\n'+$('#senderMessage').value.trim());toast('Add your real email address in the website before using this form.');window.location.href='mailto:YOUR-EMAIL@example.com?subject='+subject+'&body='+body});
+</script>
+</body>
+</html>
